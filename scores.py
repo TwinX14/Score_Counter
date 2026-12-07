@@ -1,5 +1,6 @@
 import tkinter as tk
 import keyboard
+import pygame
 
 def press_via_keyboard():
     red_btn.invoke()
